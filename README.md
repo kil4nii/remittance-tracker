@@ -2,6 +2,8 @@
 
 Final project for DDSC507 Data Wrangling and Visualization, ESLSCA University, Fall 2026.
 
+**Team:** Mohamed Kilany, Marwan Maghrabi, Amr Sidky, Mazen Abdelrasoul
+
 We use real World Bank price data to find out how much it costs to send money to Egypt, which countries and providers are cheapest, and how the cost has changed since 2016.
 
 Each row is a **price quote** collected by the World Bank, not an actual transfer. Total cost is the fee plus the exchange rate margin, as a percentage of the amount sent.
